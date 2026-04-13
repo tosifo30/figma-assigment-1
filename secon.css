@@ -1,0 +1,216 @@
+       
+* { box-sizing: 
+    border-box; margin: 0;
+        padding: 0; }
+
+    header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: transparent;
+    position: absolute;
+    width: 90%;
+    z-index: 10;
+}
+
+.logo { font-weight: 800; font-size: 1.2rem; cursor: pointer;}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+        /* Hero Section */
+.hero {
+    display: flex;
+    justify-content: center;   /* horizontal center */
+    align-items: center;       /* vertical center */
+    height: 100vh;             /* full screen height */
+}
+
+/* Image Styling */
+.hero img {
+    width: 80%;
+    height: auto;
+    padding-bottom: 65px;
+}
+.hero :hover{
+    transform: scale(1.05);
+}
+
+
+.container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: -0.02em;
+}
+
+/* Grid Layout */
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 60px 40px;
+}
+
+/* Responsive adjustment for mobile */
+@media (max-width: 600px) {
+    .article-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Article Card */
+.article-card {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    margin-bottom: 20px;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.article-card:hover img {
+    transform: scale(1.03);
+}
+
+/* Typography */
+.meta {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.description {
+    font-size: 1rem;
+    color: #444;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Subscribe Section */
+.subscribe-section {
+    padding: 100px 20px;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.subscribe-section h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #000;
+    color: #fff;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace; /* Monospace font like the button */
+    font-size: 0.9rem;
+    border-radius: 4px;
+    transition: opacity 0.2s;
+}
+
+.cta-button:hover {
+    opacity: 0.8;
+}
+
+/* Footer Section */
+footer {
+    background-color: #f6ef33; /* The bright yellow from the image */
+    padding: 40px 40px 20px 40px;
+    position: relative;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    font-size: 0.9rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.copyright {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+/* Hero Image/Graphic Area */
+.footer-graphic {
+    width: 100%;
+    height: 300px;
+    background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=1200'); /* Placeholder for the wavy texture */
+    background-size: cover;
+    background-position: center;
+    mix-blend-mode: multiply; /* Helps blend a grayscale image with the yellow background */
+    margin-bottom: 20px;
+    filter: grayscale(1) contrast(1.2);
+    opacity: 0.7;
+}
+
+/* Large Brand Text */
+.brand-name {
+    font-size: clamp(5rem, 18vw, 15rem); /* Responsive font size */
+    font-weight: 900;
+    line-height: 0.8;
+    letter-spacing: -0.05em;
+    margin-top: -20px;
+    color: #3d3d00; /* Dark olive/gold tint from the image */
+}
+
+@media (max-width: 768px) {
+    .footer-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+    }
+}
+

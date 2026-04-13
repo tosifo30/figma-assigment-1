@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    
+}
+
+/* Navigation */
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: black;
+}
+
+.nav-links span {
+    margin-left: 20px;
+    cursor: pointer;
+    color: black;
+
+}
+
+/* Main Content Card */
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: 40px 0;
+    padding: 60px 80px;
+    border-radius: 12px;
+    position: relative;
+    color: black;
+
+}
+
+.back-link {
+    text-align: center;
+    font-size: 0.8rem;
+    margin-bottom: 30px;
+    text-decoration: none;
+    display: block;
+    color: black;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    color: black;
+
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+.job-meta {
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+.apply-btn {
+    background: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 1rem;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+}
+
+p, li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Call to Action */
+.cta-section {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 40px;
+    border-top: 1px solid #eee;
+}
+
+.cta-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.2;
+}
+
+/* Footer */
+footer {
+    background-color: yellow;
+    width: 100%;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.footer-logo {
+    font-size: 8rem;
+    font-weight: 900;
+    color: #4a5400;
+    letter-spacing: -5px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .container { padding: 30px; }
+    .footer-logo { font-size: 4rem; }
+}

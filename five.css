@@ -1,0 +1,167 @@
+
+body {
+        
+    background: linear-gradient(180deg, #cde4ff 0%, #ffffff 60%, #f2eedd 100%);
+    
+}
+
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: transparent;
+    position: absolute;
+    width: 90%;
+    z-index: 10;
+}
+
+.logo { font-weight: 800; font-size: 1.2rem; cursor: pointer;}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+
+
+
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    padding: 60px 20px;
+    margin-left: 300px;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 60px;
+    letter-spacing: -2px;
+    line-height: 0.9;
+}
+
+/* Card Styles */
+.role-card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.role-content {
+    max-width: 80%;
+}
+
+.role-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+}
+
+.role-meta {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.role-description {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: #333;
+    margin: 0;
+}
+
+/* Button Styles */
+.btn {
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.85rem;
+    border-radius: 4px;
+    white-space: nowrap;
+    transition: opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* Open Application (Dashed) Card */
+.open-app-card {
+    background: rgba(255, 255, 255, 0.4);
+    border: 2px dashed #999;
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 600px) {
+    h1 { font-size: 2.5rem; }
+    .role-card, .open-app-card {
+        flex-direction: column;
+    }
+    .btn {
+        margin-top: 20px;
+        display: inline-block;
+    }
+    .role-content { max-width: 100%; }
+}
+
+
+
+/* 4. Footer Branding */
+.global-footer {
+    padding: 80px 24px 40px 24px;
+    background-color: yellow;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 60px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.footer-branding-title {
+    font-size: 16vw; /* Massive fluid typography */
+    font-weight: 900;
+    line-height: 0.75;
+    letter-spacing: -8px;
+    margin-left: -10px;
+}
+
+.legal-notice {
+    float: right;
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+
+
+
+       

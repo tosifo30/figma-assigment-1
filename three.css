@@ -1,0 +1,274 @@
+
+
+    header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: transparent;
+    position: absolute;
+    width: 90%;
+    z-index: 10;
+}
+
+.logo { font-weight: 800; font-size: 1.2rem; cursor: pointer;}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #000;
+}
+
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1.1;
+    margin: 0;
+}
+
+/* Hero Image Area */
+.hero-image {
+    width: 100%;
+    height: 400px;
+    background-color: #f2e8cf; 
+    background-image: url('img/la.png');
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 30px;
+    mix-blend-mode: multiply;
+}
+
+/* Metadata Grid */
+.meta-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    /* border-top: 4px solid #3b82f6; */
+    padding-top: 20px;
+    margin-bottom: 0;
+}
+
+.meta-info {
+    font-size: 14px;
+}
+
+.meta-label {
+    color: #888;
+    margin-bottom: 4px;
+}
+
+.meta-value {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.intro-text {
+    font-size: 18px;
+    color: #333;
+}
+
+
+.container{
+    text-align: center;
+    margin-top: 56px;
+}
+
+/* Content Area with the Blue Dotted Border */
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+}
+
+.content-body {
+    grid-column: 2;
+    /* border: 2px dashed #3b82f6; */
+    padding: 20px;
+    position: relative;
+}
+
+.content-body::before {
+    content: "1280 Fill × 240 Hug";
+    position: absolute;
+    top: -15px;
+    left: 20px;
+    color: white;
+    padding: 4px 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1 { font-size: 32px; }
+    .meta-container, .main-content {
+        grid-template-columns: 1fr;
+    }
+    .content-body { grid-column: 1; }
+    .hero-image { height: 250px; }
+}
+
+
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.5px;
+}
+
+.view-all {
+    font-size: 14px;
+    color: var(--text-main);
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.article-grid {
+    display: flex;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.article-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #f0f0f0;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.article-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+    line-height: 1.2;
+}
+
+.article-meta {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+.article-excerpt {
+    font-size: 15px;
+    color: #333;
+    margin: 0;
+    line-height: 1.5;
+}
+
+    /* Footer Section */
+footer {
+    background-color: #f6ef33; 
+    padding: 40px 40px 20px 40px;
+    position: relative;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    font-size: 0.9rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.copyright {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.footer-graphic {
+    width: 100%;
+    height: 300px;
+    background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=1200'); /* Placeholder for the wavy texture */
+    background-size: cover;
+    background-position: center;
+    mix-blend-mode: multiply; /* Helps blend a grayscale image with the yellow background */
+    margin-bottom: 20px;
+    filter: grayscale(1) contrast(1.2);
+    opacity: 0.7;
+}
+
+/* Large Brand Text */
+.brand-name {
+    font-size: clamp(5rem, 18vw, 15rem); /* Responsive font size */
+    font-weight: 900;
+    line-height: 0.8;
+    letter-spacing: -0.05em;
+    margin-top: -20px;
+    color: #3d3d00; /* Dark olive/gold tint from the image */
+}
+
+@media (max-width: 768px) {
+    .footer-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+    }
+}
+
+
+

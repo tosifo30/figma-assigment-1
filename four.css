@@ -1,0 +1,410 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: transparent;
+    position: absolute;
+    width: 90%;
+    z-index: 10;
+}
+
+.logo { font-weight: 800; font-size: 1.2rem; cursor: pointer;}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+
+.split-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+    width: 100%;
+    background-color: rgb(209, 184, 233);
+}
+
+/* Left Side: Visual/Gradient */
+.visual-side {
+    background: var(--blue-gradient);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* Floating Card Style */
+.floating-card {
+    background: white;
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    gap: 16px;
+    background-color: aqua;
+    max-width: 380px;
+    width: 100%;
+}
+
+.card-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.badge {
+    background: #fef08a; /* Yellow badge */
+    color: #854d0e;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 10px;
+    width: fit-content;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.card-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin: 0 0 12px 0;
+    line-height: 1.3;
+}
+
+.card-link {
+    font-size: 12px;
+    color: var(--text-gray);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Right Side: Content */
+.content-side {
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10% 15%;
+}
+
+.mission-label {
+    font-family: serif;
+    font-style: italic;
+    color: var(--text-gray);
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 42px;
+    line-height: 1.1;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin: 0 0 40px 0;
+    letter-spacing: -1px;
+}
+
+.btn-black {
+    background: black;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    font-family: monospace;
+    font-size: 14px;
+    cursor: pointer;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: opacity 0.2s;
+}
+
+.btn-black:hover {
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .split-container {
+        grid-template-columns: 1fr;
+    }
+    .visual-side {
+        min-height: 300px;
+    }
+}
+
+
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* --- Our Values Section --- */
+.values-header {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.values-grid {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 80px;
+}
+
+.value-card {
+    flex: 1;
+    background-color: var(--bg-light);
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.icon {
+    font-size: 24px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.value-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+}
+
+.value-card p {
+    font-size: 14px;
+    color: var(--text-main);
+    margin: 0;
+}
+
+/* --- Founder Section --- */
+.founder-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 2px solid var(--blue-accent);
+    position: relative;
+    align-items: center;
+}
+
+/* The floating "Aetherfield" badge in the top left */
+.floating-badge {
+    position: absolute;
+    top: -30px;
+    left: -10px;
+    width: 100px;
+    height: 60px;
+    border: 1px solid var(--blue-accent);
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--blue-accent);
+    transform: rotate(-10deg);
+    z-index: 10;
+}
+
+.image-box {
+    background: linear-gradient(to right, #ffffff, #fef3c7); /* subtle tan gradient */
+    overflow: hidden;
+    line-height: 0;
+}
+
+.founder-image {
+    width: 100%;
+    height: auto;
+    /* Duotone effect: grayscale + blue tint */
+    filter: grayscale(100%) brightness(100%) contrast(120%);
+    mix-blend-mode: multiply;
+    display: block;
+}
+
+.image-box-wrapper {
+    background-color: var(--blue-accent); /* Tint base */
+}
+
+.content-box {
+    padding: 60px;
+}
+
+.label {
+    font-family: serif;
+    font-style: italic;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+    display: block;
+}
+
+.content-box h2 {
+    font-size: 40px;
+    margin: 0 0 20px 0;
+    font-weight: 700;
+}
+
+.content-box p {
+    font-size: 15px;
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+    .values-grid { flex-direction: column; }
+    .founder-section { grid-template-columns: 1fr; }
+    .content-box { padding: 30px; }
+}
+
+
+        /* Container for the team section */
+.team-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Header style */
+.team-header {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: -0.02em;
+}
+
+/* Main Table styling */
+.team-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Header row styling */
+.team-table thead th {
+    font-family: "Courier New", Courier, monospace; /* To match the monospaced look in screenshot */
+    font-size: 0.85rem;
+    color: #666;
+    text-transform: capitalize;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Row cell styling */
+.team-table td {
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 0.95rem;
+}
+
+/* Specific class styling */
+.member-name {
+    font-weight: 600;
+}
+
+.member-title {
+    color: #333;
+}
+
+.member-email {
+    text-decoration: underline;
+    color: #1a1a1a;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .team-table thead {
+        display: none; /* Hide headers on small screens */
+    }
+    .team-table td {
+        display: block;
+        padding: 5px 0;
+        border: none;
+    }
+    .team-table tr {
+        display: block;
+        padding: 15px 0;
+        border-bottom: 1px solid #eee;
+    }
+}
+
+
+/* Container Styles */
+.footer-container {
+  background-color: #f4f74d; /* Bright yellow from image */
+  color: #5d5d14;            /* Dark olive text */
+  padding: 20px;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Common Row Style */
+.footer-row {
+  width: 100%;
+}
+
+/* Nav Row: Space between links and copyright */
+.nav-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.footer-links {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-links .link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Image Row: Holds the abstract texture */
+.image-row {
+  height: 200px;
+  overflow: hidden;
+}
+
+.abstract-banner {
+  width: 100%;
+  height: 100%;
+  /* Replace with your actual image URL */
+  background-image: url('https://via.placeholder.com/1200x200/808000/f4f74d?text=Abstract+Texture');
+  background-size: cover;
+  background-position: center;
+  filter: contrast(120%) grayscale(50%); /
+}
+
+/* Brand Row: Large bold text */
+.brand-row {
+  display: flex;
+  justify-content: center;
+  padding: 0;
+}
+
+.brand-name {
+  font-size: 15vw; /* Scales with screen width */
+  margin: 0;
+  line-height: 0.8;
+  letter-spacing: -5px;
+  text-transform: none;
+  font-weight: 900;
+}

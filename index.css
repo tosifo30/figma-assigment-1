@@ -1,0 +1,369 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    background: #fff;
+    line-height: 1.6;
+}
+
+/* --- Header & Nav --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: transparent;
+    position: absolute;
+    width: 90%;
+    z-index: 10;
+}
+
+.logo { font-weight: 800; font-size: 1.2rem; cursor: pointer;}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: var(--bg-gradient);
+    padding: 120px 5% 60px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+.cta-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.btn-dark { background: var(--btn-black); color: white; }
+.btn-outline { border: 1px solid var(--btn-black); color: var(--btn-black); }
+
+/* --- Dashboard Preview Mockup --- */
+.dashboard-preview {
+    background: white;
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 20px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    padding: 40px;
+    text-align: left;
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.metric-card {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.metric-card h4 { font-size: 0.7rem; text-transform: uppercase; margin: 0; color: #888; }
+.metric-card .value { font-size: 1.5rem; font-weight: 700; margin: 5px 0; }
+
+.chart-placeholder {
+    height: 200px;
+    background: linear-gradient(to top, #eee 10%, transparent 10%);
+    background-size: 30px 100%;
+    margin-top: 40px;
+    border-bottom: 2px solid #333;
+}
+
+/* --- Features Section --- */
+.features {
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.feature-image {
+    background: #e9f2ff; 
+    height: 300px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+.asli-img-placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: #f0f0f0; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-size: 1.2rem;
+    position: absolute; 
+}
+
+.asli-img-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0; 
+    transition: opacity 0.5s ease;
+}
+
+.asli-img-placeholder img.loaded {
+    opacity: 1;
+}
+
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-item {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.feature-item strong { display: block; margin-bottom: 5px; }
+
+.values-section {
+    background: #fdfaf5;
+    padding: 100px 5%;
+    text-align: center;
+}
+
+.values-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.value-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.icon { font-size: 2rem; margin-bottom: 20px; }
+
+@media (max-width: 768px) {
+    .features { grid-template-columns: 1fr; }
+    header { position: relative; width: 100%; box-sizing: border-box; }
+    nav { display: none; }
+}
+
+
+.main-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+
+/* 1. Feature Spotlight Section */
+.feature-spotlight {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--bg-card);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 100px;
+}
+
+.spotlight-media {
+    background-color: var(--brand-sky);
+    background-image: url('img/tree.png');
+    background-blend-mode: multiply;
+    background-size: cover;
+    min-height: 320px;
+}
+
+.spotlight-details {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.spotlight-details h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.spotlight-details p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* 2. Editorial / Journal Section */
+.editorial-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    margin-bottom: 120px;
+}
+
+.editorial-label {
+    position: relative;
+}
+
+.editorial-label h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.article-entry {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-top: 1px solid #e0e0e0;
+    text-decoration: none;
+    color: inherit;
+}
+
+.article-preview-img {
+    width: 120px;
+    height: 70px;
+    background: #ddd;
+    object-fit: cover;
+}
+
+.article-meta h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.1rem;
+}
+
+.article-tagline {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #999;
+}
+
+/* 3. Executive Testimony Section */
+.testimony-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    margin-bottom: 120px;
+}
+
+.testimony-portrait {
+    background-color: var(--brand-sky);
+    aspect-ratio: 1/1;
+    background-image: url('img/tora.png');
+    background-blend-mode: luminosity;
+    background-size: cover;
+}
+
+.testimony-quote {
+    font-size: 2.2rem;
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.testimony-attribution {
+    font-size: 1rem;
+}
+
+.testimony-attribution strong { display: block; margin-bottom: 4px; }
+.testimony-attribution span { color: var(--text-muted); font-size: 0.85rem; }
+
+/* Universal Button */
+.action-link {
+    background: #000;
+    color: #fff;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.8rem;
+    width: fit-content;
+    border-radius: 2px;
+}
+
+/* 4. Footer Branding */
+.global-footer {
+    padding: 80px 24px 40px 24px;
+    background-color: yellow;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 60px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.footer-branding-title {
+    font-size: 16vw; /* Massive fluid typography */
+    font-weight: 900;
+    line-height: 0.75;
+    letter-spacing: -8px;
+    margin-left: -10px;
+}
+
+.legal-notice {
+    float: right;
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+/* Responsive adjustments */
+/* @media (max-width: 850px) {
+    .feature-spotlight, .editorial-grid, .testimony-container 
+        grid-template-columns: 1fr;} */
+    
